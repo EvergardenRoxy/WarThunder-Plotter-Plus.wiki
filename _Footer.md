@@ -1,0 +1,1 @@
+[GitHub](https://github.com/EvergardenRoxy/WarThunder-Plotter-Plus) · [Releases](https://github.com/EvergardenRoxy/WarThunder-Plotter-Plus/releases) · [Issues](https://github.com/EvergardenRoxy/WarThunder-Plotter-Plus/issues) · 本项目与 Gaijin Entertainment 无关 / Not affiliated with Gaijin Entertainment.
